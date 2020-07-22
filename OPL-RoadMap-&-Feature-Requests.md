@@ -14,4 +14,4 @@
 
 | # | Feature Request | Status | Requested Date | Requester | More Info |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| 1 | Add Business Personas | TBA | 7/22/20 | Josh R. | TBD |
+| 1 | Add a way Business Personas to filter practices for their needs | TBA | 7/22/20 | Josh R. | TBD |
