@@ -6,12 +6,13 @@
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
+| Update Practice Editing Process | Approved | Med | TBD | Admin/User | Content approval process so users cannot upload images or make edits without admin approval|
 | Editorial Process | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
-| Landing Page Improvements| Approved | Large | TBD | All | Improve content on the landing page that meets marketing/sales requirements (look/feel/language style|
-| Home Page Improvements| Approved | Large | TBD | All | Improve content on Home page based on user feedback |
-| Practice Page Improvements| Approved | Large | TBD | All | Edit practices without going into Github|
-| Practice Page Template Revamp | Approved | Large | TBD | All | Edit practices without going into Github|
-| Interactive Mobious Loop on Home Page| Approved | Large | TBD | User | Edit practices without going into Github|
+| Landing Page Improvements| Approved | Medium | TBD | All | Improve the content on the landing page that meets marketing/sales requirements (look/feel/language style|
+| Home Page Improvements| Approved | Medium | TBD | All | Improve the content on Home page based on user feedback |
+| Practice Page Improvements| Approved | Medium | TBD | All | Improve the content on Practice page based |
+| Practice Page Template Revamp | Approved | Medium | TBD | All | Edit practices without going into Github|
+| Interactive Mobius Loop on Home Page| Approved | Medium| TBD | User | Edit practices without going into Github|
 
 ## Backlog of Feature Requests
 
