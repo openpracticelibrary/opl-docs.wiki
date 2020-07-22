@@ -13,7 +13,7 @@
 | Home Page Improvements| Approved | Medium | TBD | All | Improve the content on Home page based on user feedback |
 | Practice Page Improvements| Approved | Medium | TBD | All | Improve the content on Practice page based |
 | Practice Template Revamp | Approved | Medium | TBD | All | Updates to Practice template so all practices are in the same format and contain the same type of information|
-| Interactive Mobius Loop on Home Page| Approved | Medium| TBD | User | Ed|
+| Interactive Mobius Loop on Home Page| Approved | Medium| TBD | User | Designing a system that can train the user in the value and usage of the Open Practice Library|
 | "Ask Me Anything" in-app process for managing user comments | Approved | Large| TBD | User | A place on the practice page to interact with experts on a given practice|
 
 ## Backlog of Feature Requests
