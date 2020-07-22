@@ -19,4 +19,4 @@
 
 | # | Feature Request | Status | Requested Date | Requester | More Info |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| 1 | Add a way for Business Personas to filters OPL practices for their needs | TBA | 7/22/20 | Josh R. | TBD |
+| 1 | Add a way for Business Personas to filters OPL practices for their needs | TBA | 7/22/20 | Josh R. | On the sales enablement front we use several of the practices to connect the dots with our customers and open communication to further discovery and help position accurate solutions.  I wonder if there is a way to add business personas into the mix and a more of a general use type aspect to our practices. |
