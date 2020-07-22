@@ -6,8 +6,8 @@
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
-| Update Practice Editing Process | Approved | Medium | TBD | Admin/User | Content approval process so users cannot upload images or make edits without admin approval|
-| Editorial Process | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
+| Content Approval Process | Approved | Large | TBD | Admin/User | Content approval process so users cannot upload images or make edits without admin approval|
+| Practice Editing Process | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
 | Landing Page Improvements| Approved | Medium | TBD | All | Improve the content on the landing page that meets marketing/sales requirements (look/feel/language style|
 | About Page Improvements| Approved | Small | TBD | All | Improve the content on the about page that meets marketing/|
 | Home Page Improvements| Approved | Medium | TBD | All | Improve the content on Home page based on user feedback |
