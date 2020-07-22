@@ -6,7 +6,7 @@
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
-| Editorial Process | Approved | Medium | TBD | Admin/User | Edit practices without going into Github|
+| Editorial Process | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
 
 
 
