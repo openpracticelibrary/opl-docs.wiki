@@ -22,7 +22,7 @@
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
 | User Profiles| TBD | Large| TBD | All | allows users to create/edit/comment in practices |
 | "Guide me Feature"| TBD | Large| TBD | All |  |
-| OAuth Implementation | TBD | Large| TBD | All |  |
+| OAuth Service Implementation | TBD | Large| TBD | All |  |
 
 ### Later (v3.x)
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
