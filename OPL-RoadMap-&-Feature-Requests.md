@@ -16,7 +16,7 @@
 | Interactive Mobius Loop on Home Page| Approved | Medium| TBD | User | Designing a system that can train the user in the value and usage of the Open Practice Library|
 | "Ask Me Anything" in-app process for managing user comments | Approved | Large| TBD | User | A place on the practice page to interact with experts on a given practice|
 
-### Longer Term (TBD)
+### Longer Term (v3.1)
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
