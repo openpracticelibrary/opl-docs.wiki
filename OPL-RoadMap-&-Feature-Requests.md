@@ -21,7 +21,17 @@
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
 | User Profiles| TBD | Large| TBD | All | allows users to create/edit/comment in practices |
+| "Guide me Feature"| TBD | Large| TBD | All |  |
 
+### Later (v3.x)
+| **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
+| ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
+| Experiment with Practices| TBD | TBD | TBD | TBD | Hold |
+| Way for users to save practices and build agendas/workshops| TBD | TBD | TBD | TBD | Hold |
+| Way for organizations to highlight/curate their own content| TBD | TBD | TBD | TBD | Hold |
+| Notify users of updates relevant to them| TBD | TBD | TBD | TBD | Hold |
+| Improve community communication| TBD | TBD | TBD | TBD | Hold |
+| Figure out way to upskill users| TBD | TBD | TBD | TBD | Hold |
 
 ## Backlog of Feature Requests
 
