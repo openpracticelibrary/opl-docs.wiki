@@ -9,11 +9,12 @@
 | Content Approval Process | Approved | Large | TBD | Admin/User | Content approval process so users cannot upload images or make edits without admin approval|
 | Practice Editing Process | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
 | Landing Page Improvements| Approved | Medium | TBD | All | Improve the content on the landing page that meets marketing/sales requirements (look/feel/language style|
-| About Page Improvements| Approved | Small | TBD | All | Improve the content on the about page that meets marketing/|
+| About Page Improvements| Approved | Small | TBD | All | Improve the content on the about page so that users better understand what OPL is and who's behind it in order to get the value out of the tool and build trust in it|
 | Home Page Improvements| Approved | Medium | TBD | All | Improve the content on Home page based on user feedback |
 | Practice Page Improvements| Approved | Medium | TBD | All | Improve the content on Practice page based |
 | Practice Template Revamp | Approved | Medium | TBD | All | Updates to Practice template so all practices are in the same format and contain the same type of information|
 | Interactive Mobius Loop on Home Page| Approved | Medium| TBD | User | Ed|
+| "Ask Me Anything" in-app process for managing user comments | Approved | Large| TBD | User | A place on the practice page to interact with experts on a given practice|
 
 ## Backlog of Feature Requests
 
