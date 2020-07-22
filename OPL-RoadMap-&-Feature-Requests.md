@@ -4,10 +4,12 @@
 
 ### Near Term (v3)
 
+| **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
+| ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
+| 11) Duplicate previous engagements, or use pre-filled templates | Approved | Medium | TBD | EL | Saves time when creating new engagements|
 
 
 
-## Existing releases and past RoadMap content:
 
 
 ## Backlog of Feature Requests
