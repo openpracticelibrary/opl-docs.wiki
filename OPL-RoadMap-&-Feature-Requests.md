@@ -20,6 +20,8 @@
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
+| User Profiles| TBD | Large| TBD | All | allows users to create/edit/comment in practices |
+
 
 ## Backlog of Feature Requests
 
