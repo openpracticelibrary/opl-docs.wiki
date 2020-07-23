@@ -9,3 +9,10 @@
 - [OPL Release Notes](OPL-Release-Notes)
 
 ### Contributing to OPL
+
+### OPL Personas
+- [NOVA (Novice Facilatator)](https://docs.google.com/presentation/d/1rKeB68iZyZl9EizXtuNfWzYHtrJaaFpBZK4ZbKVDOrU/edit?usp=sharing)
+- [Brenda (Thought Leader)](https://docs.google.com/presentation/d/1yhzyfFTyd1J5g7zsaF39oA271DRmTrmI4-A0VBkVNUs/edit?usp=sharing)
+
+### Useful Links
+- [Showcase Recordings](OPL-Showcase-Recordings)
