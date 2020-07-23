@@ -9,6 +9,9 @@
 - [OPL Release Notes](OPL-Release-Notes)
 
 ### Contributing to OPL
+- Developing (Frontend)
+- Developing (Backend)
+- Developing (Git API)
 
 ### OPL Personas
 - [NOVA (Novice Facilitator)](https://docs.google.com/presentation/d/1rKeB68iZyZl9EizXtuNfWzYHtrJaaFpBZK4ZbKVDOrU/edit?usp=sharing)
