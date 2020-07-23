@@ -3,8 +3,8 @@
 ## OPL
 - [OPL FAQ](OPL-FAQ)
 - [OPL Overview](OPL-Overview)
-- [OPL Technical Details](Open-Management-Technical-Details)
-- [OPL RoadMap & Feature Requests](OPL RoadMap & Feature Requests)
+- [OPL Technical Details](OPL-Technical-Details)
+- [OPL RoadMap & Feature Requests](OPL-RoadMap & Feature Requests)
 - [OPL](OMP-Milestones-Overview)
 - [OPL Release Notes](OPL-Release-Notes)
 
