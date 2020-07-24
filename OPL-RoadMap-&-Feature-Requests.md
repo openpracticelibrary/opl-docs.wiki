@@ -2,21 +2,30 @@
 
 ## Roadmap
 
-### Near Term (v3)
+
+
+### Next (v2.x)
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
-| Content Approval Process | Approved | Large | TBD | Admin/User | Content approval process so users cannot upload images or make edits without admin approval|
-| In-Line Editing for Practices | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
 | Landing Page Improvements| Approved | Medium | TBD | All | Improve the content on the landing page that meets marketing/sales requirements (look/feel/language style|
 | About Page Improvements| Approved | Small | TBD | All | Improve the content on the about page so that users better understand what OPL is and who's behind it in order to get the value out of the tool and build trust in it|
 | Home Page Improvements| Approved | Medium | TBD | All | Improve the content on Home page based on user feedback |
 | Practice Page Improvements| Approved | Medium | TBD | All | Improve the content on Practice page based |
 | Practice Template Revamp | Approved | Medium | TBD | All | Updates to Practice template so all practices are in the same format and contain the same type of information|
 | Interactive Mobius Loop on Home Page| Approved | Medium| TBD | User | A system that can train the user in the value and usage of the Open Practice Library|
-| "Ask Me Anything" in-app process for managing user comments | Approved | Large| TBD | User | A place on the practice page to interact with experts on a given practice|
 |Content Filters| Approved | Med| TBD | All | Filtering options at the top of the all practices page, so that users can easily condense and consume the practices in OPL |
 |Card hover state| Approved | Med| TBD | All | user can hover over a practice card from the all practices page, so that they can determine whether or not to learn more |
+
+
+### Near Term (v3)
+
+| **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
+| ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
+|Updated Content Approval Process | Approved | Large | TBD | Admin/User | Content approval process so users cannot upload images or make edits without admin approval|
+| In-Line Editing for Practices | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
+| "Ask Me Anything" in-app process for managing user comments | Approved | Large| TBD | User | A place on the practice page to interact with experts on a given practice|
+
 
 
 ### Longer Term (v3.1)
