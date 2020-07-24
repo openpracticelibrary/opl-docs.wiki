@@ -13,8 +13,8 @@
 | Home Page Improvements| Approved | Medium | TBD | All | Improve the content on Home page based on user feedback |
 | Practice Page Improvements| Approved | Medium | TBD | All | Improve the content on Practice page based |
 | Practice Template Revamp | Approved | Medium | TBD | All | Updates to Practice template so all practices are in the same format and contain the same type of information|
-| Interactive Mobius Loop on Home Page| Approved | Medium| TBD | User | A system that can train the user in the value and usage of the Open Practice Library|
-|Content Filters| Approved | Med| TBD | All | Filtering options at the top of the all practices page, so that users can easily condense and consume the practices in OPL |
+| Interactive Mobius Loop on Home Page| Approved | Large | TBD | User | A system that can train the user in the value and usage of the Open Practice Library|
+|Content Filters| Approved | Large| TBD | All | Filtering options at the top of the all practices page, so that users can easily condense and consume the practices in OPL |
 |Card hover state| Approved | Med| TBD | All | user can hover over a practice card from the all practices page, so that they can determine whether or not to learn more |
 
 
