@@ -8,7 +8,7 @@
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
-| Landing Page Improvements| Approved | Medium | TBD | All | Improve the content on the landing page that meets marketing/sales requirements (look/feel/language style|
+| Landing (Learn) Page Improvements| Approved | Medium | TBD | All | Improve the content on the landing page that meets marketing/sales requirements (look/feel/language style|
 | About Page Improvements| Approved | Small | TBD | All | Improve the content on the about page so that users better understand what OPL is and who's behind it in order to get the value out of the tool and build trust in it|
 | Home Page Improvements| Approved | Medium | TBD | All | Improve the content on Home page based on user feedback |
 | Practice Page Improvements| Approved | Medium | TBD | All | Improve the content on Practice page based |
