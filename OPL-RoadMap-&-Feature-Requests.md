@@ -51,4 +51,4 @@
 | # | Feature Request | Status | Requested Date | Requester | More Info |
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | 1 | Add a way for Business Personas to filters OPL practices for their needs | TBA | 7/22/20 | Josh R. | On the sales enablement front we use several of the practices to connect the dots with our customers and open communication to further discovery and help position accurate solutions.  I wonder if there is a way to add business personas into the mix and a more of a general use type aspect to our practices. |
-| 2 | Add estimated practice time to practice pages. |
+| 2 | Add estimated practice time to practice pages. | TBA | Kris P. | There are use cases, particularly within PMO, when users want to select a practice that fits into a certain allocated timeframe. Would like to annotate the estimated time a practice takes to run on the practice page to communicate this to users and also allow for filtering of practices to only show those that fit within certain timeframes. |
