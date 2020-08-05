@@ -4,7 +4,7 @@
 
 
 
-### Next (v2.x)
+### Next (v2.2)
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
@@ -18,13 +18,11 @@
 |Card hover state| Approved | Med| TBD | All | user can hover over a practice card from the all practices page, so that they can determine whether or not to learn more |
 
 
-### Near Term (v3)
+### Near Term (v2.3)
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
-|Updated Content Approval Process | Approved | Large | TBD | Admin/User | Content approval process so users cannot upload images or make edits without admin approval|
-| In-Line Editing for Practices | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
-| "Ask Me Anything" in-app process for managing user comments | Approved | Large| TBD | User | A place on the practice page to interact with experts on a given practice|
+
 
 
 
@@ -32,6 +30,9 @@
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
+|Updated Content Approval Process | Approved | Large | TBD | Admin/User | Content approval process so users cannot upload images or make edits without admin approval|
+| In-Line Editing for Practices | Approved | Large | TBD | Admin/User | Edit practices without going into Github|
+| "Ask Me Anything" in-app process for managing user comments | Approved | Large| TBD | User | A place on the practice page to interact with experts on a given practice|
 | User Profiles| TBD | Large| TBD | All | allows users to create/edit/comment in practices |
 | "Guide me Feature"| TBD | Large| TBD | All |  |
 | OAuth Service Implementation | TBD | Large| TBD | All |  |
