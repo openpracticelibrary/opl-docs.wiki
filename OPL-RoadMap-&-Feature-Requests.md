@@ -22,9 +22,10 @@
 
 | **Feature** | **Status** | **Size** | **More Info** | **Primary Actor** | **Business Value** |
 | ----------- | ---------- | -------- | ------------- | ----------------- | ------------------ |
-
-
-
+|User communication solution (chat)| Approved | Large | TBD | TBD | TBD|
+|Additional filters for navigating practices| Approved | Large | TBD | TBD | TBD|
+|Continued user testing| Approved | Large | TBD | TBD | TBD|
+|Improving overall UX| Approved | Large | TBD | TBD | TBD|
 
 ### Longer Term (v3.1)
 
